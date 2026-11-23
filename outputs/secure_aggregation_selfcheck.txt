@@ -1,0 +1,6 @@
+Building simulated site graphs for the secure-aggregation self-check...
+Compared 22384 edges. Max |plaintext - secure_sum| = 0.000000002
+PASS: secure aggregation exactly reproduces plaintext summation (masks cancel correctly).
+
+Example: site 0's TRUE local count for edge ('411', '414') is 486.
+The value it actually TRANSMITS to the coordinator is -834214.54 -- unrecoverable without the other sites' pairwise masks.

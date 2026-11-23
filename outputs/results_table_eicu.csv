@@ -1,0 +1,10 @@
+method,edge_jaccard,top_300_backbone_overlap,shared_edge_weight_spearman_rho,module_ari,module_nmi,degree_spearman_rho,n_shared_edges,module_n_shared_nodes
+Naive federation (raw codes),0.0002,0.0000,1.0000,0.3250,0.6516,1.0000,10,10
+Naive* (mapped after aggregation),0.8139,0.8462,0.9664,0.5874,0.6534,0.9946,11938,341
+Feature-norm. baseline (raw),0.0002,0.0000,0.9636,0.0288,0.4274,0.9394,10,10
+Feature-norm.* (mapped),0.6370,0.8018,0.8898,0.6759,0.6095,0.9592,9690,333
+FedNI-heuristic (raw),0.0001,0.0000,0.5758,0.3779,0.5715,0.9394,10,10
+FedNI-heur.* (mapped),0.7819,0.4085,0.8354,0.3050,0.2995,0.9795,14276,355
+FedNI-GAN baseline (raw),0.0001,0.0000,0.0357,-0.0819,0.0774,0.2364,7,10
+FedNI-GAN* (mapped),0.1879,0.0327,0.0495,0.0188,0.0355,0.3823,6345,358
+Harmonized federation (ours),1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,14667,358

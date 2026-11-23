@@ -1,0 +1,15 @@
+DATA NOT INCLUDED
+------------------
+This deliverable excludes /data (338MB of raw UCI Diabetes 130-US
+Hospitals + eICU-CRD source files) since they are large, third-party,
+credentialed-access datasets, not code.
+
+To reproduce results:
+  1. UCI Diabetes 130-US Hospitals: download 'diabetic_data.csv' and
+     'IDS_mapping.csv' (freely available, UCI ML Repository) into ./data/
+  2. eICU Collaborative Research Database: requires PhysioNet
+     credentialed access (https://physionet.org/content/eicu-crd/).
+     Download diagnosis.csv, patient.csv, hospital.csv into ./data/
+
+See README.md 'Data' section for exact expected file layout.
+

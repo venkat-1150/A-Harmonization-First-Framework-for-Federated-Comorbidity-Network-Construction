@@ -1,0 +1,42 @@
+[
+  {
+    "laplace_scale": 0.5,
+    "n_edges_released": 5867,
+    "per_edge_epsilon": 2.0,
+    "naive_sequential_composition_epsilon": 11734.0,
+    "advanced_composition_epsilon": 75704.28335315522,
+    "advanced_composition_delta": 1e-05
+  },
+  {
+    "laplace_scale": 1.0,
+    "n_edges_released": 5867,
+    "per_edge_epsilon": 1.0,
+    "naive_sequential_composition_epsilon": 5867.0,
+    "advanced_composition_epsilon": 10448.709031720697,
+    "advanced_composition_delta": 1e-05
+  },
+  {
+    "laplace_scale": 2.0,
+    "n_edges_released": 5867,
+    "per_edge_epsilon": 0.5,
+    "naive_sequential_composition_epsilon": 2933.5,
+    "advanced_composition_epsilon": 2086.798619674566,
+    "advanced_composition_delta": 1e-05
+  },
+  {
+    "laplace_scale": 4.0,
+    "n_edges_released": 5867,
+    "per_edge_epsilon": 0.25,
+    "naive_sequential_composition_epsilon": 1466.75,
+    "advanced_composition_epsilon": 508.4816659646147,
+    "advanced_composition_delta": 1e-05
+  },
+  {
+    "laplace_scale": 8.0,
+    "n_edges_released": 5867,
+    "per_edge_epsilon": 0.125,
+    "naive_sequential_composition_epsilon": 733.375,
+    "advanced_composition_epsilon": 143.59143978681874,
+    "advanced_composition_delta": 1e-05
+  }
+]

@@ -1,0 +1,15 @@
+pandas>=1.5,<4.0
+numpy>=1.23,<3.0
+networkx>=3.0,<4.0
+scikit-learn>=1.2,<2.0
+scipy>=1.9,<2.0
+matplotlib>=3.6,<4.0
+torch>=2.0
+
+# Verified working combination (full pipeline re-run end-to-end on both
+# the UCI diabetes dataset and real eICU data during the Q1-revision pass):
+#   pandas 3.0.2, numpy 2.4.4, scikit-learn 1.8.0, networkx 3.6.1,
+#   scipy 1.17.1, matplotlib 3.10.8
+# The previous upper bounds (pandas<3.0, numpy<2.0) excluded this
+# already-verified-working combination; loosened based on an actual
+# clean run, not just relaxed speculatively.

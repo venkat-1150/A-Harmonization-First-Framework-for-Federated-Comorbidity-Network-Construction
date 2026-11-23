@@ -1,0 +1,74 @@
+[
+  {
+    "noise_rate": 0.0,
+    "n_seeds": 1,
+    "naive_edge_jaccard_mean": 0.5967625899280575,
+    "naive_edge_jaccard_std": 0.0,
+    "naive_module_ari_mean": 0.6308715120003329,
+    "naive_module_ari_std": 0.0,
+    "harmonized_edge_jaccard_mean": 0.9984670413898825,
+    "harmonized_edge_jaccard_std": 0.0,
+    "harmonized_module_ari_mean": 1.0,
+    "harmonized_module_ari_std": 0.0
+  },
+  {
+    "noise_rate": 0.05,
+    "n_seeds": 10,
+    "naive_edge_jaccard_mean": 0.534725059132003,
+    "naive_edge_jaccard_std": 0.0023445418479686947,
+    "naive_module_ari_mean": 0.3705692878218912,
+    "naive_module_ari_std": 0.02113577596791616,
+    "harmonized_edge_jaccard_mean": 0.8306948312125708,
+    "harmonized_edge_jaccard_std": 0.004105461222661149,
+    "harmonized_module_ari_mean": 0.7839029624814904,
+    "harmonized_module_ari_std": 0.022889454366881435
+  },
+  {
+    "noise_rate": 0.1,
+    "n_seeds": 10,
+    "naive_edge_jaccard_mean": 0.4826367144117226,
+    "naive_edge_jaccard_std": 0.0025604157072837835,
+    "naive_module_ari_mean": 0.35260115740405795,
+    "naive_module_ari_std": 0.03789360481694975,
+    "harmonized_edge_jaccard_mean": 0.7209383710823446,
+    "harmonized_edge_jaccard_std": 0.003818314581366355,
+    "harmonized_module_ari_mean": 0.7193212852153956,
+    "harmonized_module_ari_std": 0.028535533521111135
+  },
+  {
+    "noise_rate": 0.2,
+    "n_seeds": 10,
+    "naive_edge_jaccard_mean": 0.40122319798837414,
+    "naive_edge_jaccard_std": 0.0020870770254930865,
+    "naive_module_ari_mean": 0.3030229392602365,
+    "naive_module_ari_std": 0.020868576651889587,
+    "harmonized_edge_jaccard_mean": 0.571835733115658,
+    "harmonized_edge_jaccard_std": 0.0028027875223355443,
+    "harmonized_module_ari_mean": 0.5406832708133182,
+    "harmonized_module_ari_std": 0.074178836057678
+  },
+  {
+    "noise_rate": 0.3,
+    "n_seeds": 10,
+    "naive_edge_jaccard_mean": 0.3405764613322929,
+    "naive_edge_jaccard_std": 0.0015038402176528254,
+    "naive_module_ari_mean": 0.2978407612029018,
+    "naive_module_ari_std": 0.04281350351990815,
+    "harmonized_edge_jaccard_mean": 0.4710643313636867,
+    "harmonized_edge_jaccard_std": 0.002171213459284306,
+    "harmonized_module_ari_mean": 0.4653022613912654,
+    "harmonized_module_ari_std": 0.06148716532430369
+  },
+  {
+    "noise_rate": 0.4,
+    "n_seeds": 10,
+    "naive_edge_jaccard_mean": 0.2898596032327415,
+    "naive_edge_jaccard_std": 0.001816024910946485,
+    "naive_module_ari_mean": 0.2948259932623053,
+    "naive_module_ari_std": 0.026683166877954186,
+    "harmonized_edge_jaccard_mean": 0.3932147115636444,
+    "harmonized_edge_jaccard_std": 0.0022927136665703606,
+    "harmonized_module_ari_mean": 0.39243008623960196,
+    "harmonized_module_ari_std": 0.03627616798125402
+  }
+]

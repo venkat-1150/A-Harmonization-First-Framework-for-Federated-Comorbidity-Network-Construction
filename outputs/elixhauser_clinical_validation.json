@@ -1,0 +1,16 @@
+{
+  "n_total_nodes_in_graph": 517,
+  "n_elixhauser_labeled_nodes": 76,
+  "n_nodes_evaluated": 58,
+  "n_elixhauser_categories_evaluated": 11,
+  "n_detected_communities": 7,
+  "ari_vs_real_elixhauser_taxonomy": 0.19592026190216646,
+  "nmi_vs_real_elixhauser_taxonomy": 0.46777051486578136,
+  "random_baseline_ari_mean": -0.002173984900538362,
+  "random_baseline_ari_std": 0.02169782232568494,
+  "random_baseline_nmi_mean": 0.22047231539350143,
+  "random_baseline_nmi_std": 0.0318824403133079,
+  "random_baseline_ari_pvalue": 0.004975124378109453,
+  "random_baseline_nmi_pvalue": 0.004975124378109453,
+  "n_permutations": 200
+}
