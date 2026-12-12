@@ -75,15 +75,19 @@ fednetmed/
 
 ---
 
-## Setup & Data
+## Setup & Datasets
 
-1. Install dependencies:
+1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
-2. Place datasets in `./data/` (raw patient CSVs are excluded per `DATA_NOTICE.txt`):
-   - **UCI Diabetes 130-US Hospitals:** Download `diabetic_data.csv` and `IDS_mapping.csv` from the UCI ML Repository into `./data/`.
-   - **eICU-CRD:** Obtain credentialed access via [PhysioNet](https://physionet.org/content/eicu-crd/) and place `patient.csv`, `diagnosis.csv`, and `hospital.csv` into `./data/`.
+
+2. **Download the datasets into `./data/`** *(raw patient CSVs are excluded from this repository per GitHub file limits and PhysioNet's Data Use Agreement; see [DATA_NOTICE.txt](DATA_NOTICE.txt))*:
+
+   | Dataset | Official Source | Access Type | Required Files in `./data/` | Reference |
+   |---|---|---|---|---|
+   | **Diabetes 130-US Hospitals (1999–2008)** | [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | Public (Open Access) | `diabetic_data.csv`, `IDS_mapping.csv` | Strack et al. (2014) |
+   | **eICU Collaborative Research Database (eICU-CRD)** | [PhysioNet eICU-CRD](https://physionet.org/content/eicu-crd/) | Credentialed (DUA required) | `patient.csv`, `diagnosis.csv`, `hospital.csv` | Pollard et al. (2018) |
 
 ---
 
